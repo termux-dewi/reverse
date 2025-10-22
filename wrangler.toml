@@ -1,0 +1,3 @@
+name = "proxy"
+main = "workers.js" # Path ke file Worker Anda
+compatibility_date = "2025-10-22"
